@@ -1,77 +1,13 @@
 {
   "Kisumu": {
     "malaria": {
-      "run_date": "2026-11-30",
+      "run_date": "2026-12-03",
       "county": "Kisumu",
       "disease": "malaria",
-      "risk_score": 19.4,
+      "risk_score": 20.1,
       "alert_level": "normal",
-      "rainfall_mm": 13.6,
-      "temperature_c": 24.999999999999996,
-      "ndvi": 0.5,
-      "wash_score": 0.6,
-      "mobility_score": 0.4,
-      "health_capacity_score": 0.5,
-      "data_quality_score": 0.7,
-      "top_drivers": [
-        "rainfall_mm_total_14d",
-        "rainfall_anomaly",
-        "temperature_c_mean",
-        "health_capacity_score",
-        "water_access_proxy"
-      ],
-      "recommended_actions": [
-        "Continue routine monitoring; no additional action required.",
-        "Inspect drainage and water sources for contamination risk after heavy rainfall.",
-        "Investigate unusual rainfall pattern versus county baseline.",
-        "Assess bed and staffing capacity; request reinforcement if strained."
-      ],
-      "explanation": "Kisumu is at normal/routine risk for malaria (19.4%), driven mainly by recent rainfall totals, rainfall running above normal for the area, and average temperatures. This estimate reflects current environmental and health-system conditions, not a confirmed outbreak.",
-      "reported_cases": 10,
-      "cases_source": "placeholder_synthetic"
-    },
-    "cholera": {
-      "run_date": "2026-11-30",
-      "county": "Kisumu",
-      "disease": "cholera",
-      "risk_score": 7.0,
-      "alert_level": "normal",
-      "rainfall_mm": 13.6,
-      "temperature_c": 24.999999999999996,
-      "ndvi": 0.5,
-      "wash_score": 0.6,
-      "mobility_score": 0.4,
-      "health_capacity_score": 0.5,
-      "data_quality_score": 0.7,
-      "top_drivers": [
-        "rainfall_mm_total_14d",
-        "rainfall_anomaly",
-        "mobility_score",
-        "data_quality_score",
-        "wash_score"
-      ],
-      "recommended_actions": [
-        "Continue routine monitoring; no additional action required.",
-        "Inspect drainage and water sources for contamination risk after heavy rainfall.",
-        "Investigate unusual rainfall pattern versus county baseline.",
-        "Coordinate cross-border screening given elevated population movement.",
-        "Follow up with reporting facilities \u2014 confidence in this score is reduced by data gaps.",
-        "Coordinate with WASH partners on water/sanitation gaps."
-      ],
-      "explanation": "Kisumu is at normal/routine risk for cholera (7.0%), driven mainly by recent rainfall totals, rainfall running above normal for the area, and population movement levels. This estimate reflects current environmental and health-system conditions, not a confirmed outbreak.",
-      "reported_cases": 9,
-      "cases_source": "placeholder_synthetic"
-    }
-  },
-  "Siaya": {
-    "malaria": {
-      "run_date": "2026-11-30",
-      "county": "Siaya",
-      "disease": "malaria",
-      "risk_score": 27.0,
-      "alert_level": "normal",
-      "rainfall_mm": 33.6,
-      "temperature_c": 23.066666666666663,
+      "rainfall_mm": 18.4,
+      "temperature_c": 25.446666666666665,
       "ndvi": 0.5,
       "wash_score": 0.6,
       "mobility_score": 0.4,
@@ -91,18 +27,18 @@
         "Follow up with reporting facilities \u2014 confidence in this score is reduced by data gaps.",
         "Assess bed and staffing capacity; request reinforcement if strained."
       ],
-      "explanation": "Siaya is at normal/routine risk for malaria (27.0%), driven mainly by recent rainfall totals, rainfall running above normal for the area, and average temperatures. This estimate reflects current environmental and health-system conditions, not a confirmed outbreak.",
-      "reported_cases": 30,
+      "explanation": "Kisumu is at normal/routine risk for malaria (20.1%), driven mainly by recent rainfall totals, rainfall running above normal for the area, and average temperatures. This estimate reflects current environmental and health-system conditions, not a confirmed outbreak.",
+      "reported_cases": 9,
       "cases_source": "placeholder_synthetic"
     },
     "cholera": {
-      "run_date": "2026-11-30",
-      "county": "Siaya",
+      "run_date": "2026-12-03",
+      "county": "Kisumu",
       "disease": "cholera",
-      "risk_score": 12.2,
+      "risk_score": 7.1,
       "alert_level": "normal",
-      "rainfall_mm": 33.6,
-      "temperature_c": 23.066666666666663,
+      "rainfall_mm": 18.4,
+      "temperature_c": 25.446666666666665,
       "ndvi": 0.5,
       "wash_score": 0.6,
       "mobility_score": 0.4,
@@ -111,31 +47,32 @@
       "top_drivers": [
         "rainfall_mm_total_14d",
         "rainfall_anomaly",
-        "data_quality_score",
         "mobility_score",
-        "beds_proxy"
+        "data_quality_score",
+        "health_capacity_score"
       ],
       "recommended_actions": [
         "Continue routine monitoring; no additional action required.",
         "Inspect drainage and water sources for contamination risk after heavy rainfall.",
         "Investigate unusual rainfall pattern versus county baseline.",
+        "Coordinate cross-border screening given elevated population movement.",
         "Follow up with reporting facilities \u2014 confidence in this score is reduced by data gaps.",
-        "Coordinate cross-border screening given elevated population movement."
+        "Assess bed and staffing capacity; request reinforcement if strained."
       ],
-      "explanation": "Siaya is at normal/routine risk for cholera (12.2%), driven mainly by recent rainfall totals, rainfall running above normal for the area, and completeness of recent reporting. This estimate reflects current environmental and health-system conditions, not a confirmed outbreak.",
+      "explanation": "Kisumu is at normal/routine risk for cholera (7.1%), driven mainly by recent rainfall totals, rainfall running above normal for the area, and population movement levels. This estimate reflects current environmental and health-system conditions, not a confirmed outbreak.",
       "reported_cases": 0,
       "cases_source": "placeholder_synthetic"
     }
   },
-  "Homa Bay": {
+  "Siaya": {
     "malaria": {
-      "run_date": "2026-11-30",
-      "county": "Homa Bay",
+      "run_date": "2026-12-03",
+      "county": "Siaya",
       "disease": "malaria",
-      "risk_score": 27.2,
+      "risk_score": 23.4,
       "alert_level": "normal",
-      "rainfall_mm": 31.200000000000003,
-      "temperature_c": 23.939999999999998,
+      "rainfall_mm": 35.2,
+      "temperature_c": 23.40666666666667,
       "ndvi": 0.5,
       "wash_score": 0.6,
       "mobility_score": 0.4,
@@ -145,28 +82,27 @@
         "rainfall_mm_total_14d",
         "rainfall_anomaly",
         "temperature_c_mean",
-        "health_capacity_score",
-        "data_quality_score"
+        "data_quality_score",
+        "rainfall_mm_latest"
       ],
       "recommended_actions": [
         "Continue routine monitoring; no additional action required.",
         "Inspect drainage and water sources for contamination risk after heavy rainfall.",
         "Investigate unusual rainfall pattern versus county baseline.",
-        "Assess bed and staffing capacity; request reinforcement if strained.",
         "Follow up with reporting facilities \u2014 confidence in this score is reduced by data gaps."
       ],
-      "explanation": "Homa Bay is at normal/routine risk for malaria (27.2%), driven mainly by recent rainfall totals, rainfall running above normal for the area, and average temperatures. This estimate reflects current environmental and health-system conditions, not a confirmed outbreak.",
-      "reported_cases": 22,
+      "explanation": "Siaya is at normal/routine risk for malaria (23.4%), driven mainly by recent rainfall totals, rainfall running above normal for the area, and average temperatures. This estimate reflects current environmental and health-system conditions, not a confirmed outbreak.",
+      "reported_cases": 14,
       "cases_source": "placeholder_synthetic"
     },
     "cholera": {
-      "run_date": "2026-11-30",
-      "county": "Homa Bay",
+      "run_date": "2026-12-03",
+      "county": "Siaya",
       "disease": "cholera",
-      "risk_score": 12.2,
+      "risk_score": 12.8,
       "alert_level": "normal",
-      "rainfall_mm": 31.200000000000003,
-      "temperature_c": 23.939999999999998,
+      "rainfall_mm": 35.2,
+      "temperature_c": 23.40666666666667,
       "ndvi": 0.5,
       "wash_score": 0.6,
       "mobility_score": 0.4,
@@ -186,20 +122,84 @@
         "Follow up with reporting facilities \u2014 confidence in this score is reduced by data gaps.",
         "Coordinate cross-border screening given elevated population movement."
       ],
-      "explanation": "Homa Bay is at normal/routine risk for cholera (12.2%), driven mainly by recent rainfall totals, rainfall running above normal for the area, and completeness of recent reporting. This estimate reflects current environmental and health-system conditions, not a confirmed outbreak.",
+      "explanation": "Siaya is at normal/routine risk for cholera (12.8%), driven mainly by recent rainfall totals, rainfall running above normal for the area, and completeness of recent reporting. This estimate reflects current environmental and health-system conditions, not a confirmed outbreak.",
+      "reported_cases": 3,
+      "cases_source": "placeholder_synthetic"
+    }
+  },
+  "Homa Bay": {
+    "malaria": {
+      "run_date": "2026-12-03",
+      "county": "Homa Bay",
+      "disease": "malaria",
+      "risk_score": 23.8,
+      "alert_level": "normal",
+      "rainfall_mm": 32.2,
+      "temperature_c": 24.313333333333333,
+      "ndvi": 0.5,
+      "wash_score": 0.6,
+      "mobility_score": 0.4,
+      "health_capacity_score": 0.5,
+      "data_quality_score": 0.7,
+      "top_drivers": [
+        "rainfall_mm_total_14d",
+        "rainfall_anomaly",
+        "temperature_c_mean",
+        "data_quality_score",
+        "health_capacity_score"
+      ],
+      "recommended_actions": [
+        "Continue routine monitoring; no additional action required.",
+        "Inspect drainage and water sources for contamination risk after heavy rainfall.",
+        "Investigate unusual rainfall pattern versus county baseline.",
+        "Follow up with reporting facilities \u2014 confidence in this score is reduced by data gaps.",
+        "Assess bed and staffing capacity; request reinforcement if strained."
+      ],
+      "explanation": "Homa Bay is at normal/routine risk for malaria (23.8%), driven mainly by recent rainfall totals, rainfall running above normal for the area, and average temperatures. This estimate reflects current environmental and health-system conditions, not a confirmed outbreak.",
+      "reported_cases": 26,
+      "cases_source": "placeholder_synthetic"
+    },
+    "cholera": {
+      "run_date": "2026-12-03",
+      "county": "Homa Bay",
+      "disease": "cholera",
+      "risk_score": 12.8,
+      "alert_level": "normal",
+      "rainfall_mm": 32.2,
+      "temperature_c": 24.313333333333333,
+      "ndvi": 0.5,
+      "wash_score": 0.6,
+      "mobility_score": 0.4,
+      "health_capacity_score": 0.5,
+      "data_quality_score": 0.7,
+      "top_drivers": [
+        "rainfall_mm_total_14d",
+        "rainfall_anomaly",
+        "data_quality_score",
+        "mobility_score",
+        "beds_proxy"
+      ],
+      "recommended_actions": [
+        "Continue routine monitoring; no additional action required.",
+        "Inspect drainage and water sources for contamination risk after heavy rainfall.",
+        "Investigate unusual rainfall pattern versus county baseline.",
+        "Follow up with reporting facilities \u2014 confidence in this score is reduced by data gaps.",
+        "Coordinate cross-border screening given elevated population movement."
+      ],
+      "explanation": "Homa Bay is at normal/routine risk for cholera (12.8%), driven mainly by recent rainfall totals, rainfall running above normal for the area, and completeness of recent reporting. This estimate reflects current environmental and health-system conditions, not a confirmed outbreak.",
       "reported_cases": 0,
       "cases_source": "placeholder_synthetic"
     }
   },
   "Migori": {
     "malaria": {
-      "run_date": "2026-11-30",
+      "run_date": "2026-12-03",
       "county": "Migori",
       "disease": "malaria",
-      "risk_score": 27.0,
+      "risk_score": 21.5,
       "alert_level": "normal",
-      "rainfall_mm": 29.8,
-      "temperature_c": 22.53333333333334,
+      "rainfall_mm": 28.7,
+      "temperature_c": 23.093333333333327,
       "ndvi": 0.5,
       "wash_score": 0.6,
       "mobility_score": 0.4,
@@ -208,29 +208,28 @@
       "top_drivers": [
         "rainfall_mm_total_14d",
         "rainfall_anomaly",
+        "rainfall_mm_latest",
         "temperature_c_mean",
-        "health_capacity_score",
         "data_quality_score"
       ],
       "recommended_actions": [
         "Continue routine monitoring; no additional action required.",
         "Inspect drainage and water sources for contamination risk after heavy rainfall.",
         "Investigate unusual rainfall pattern versus county baseline.",
-        "Assess bed and staffing capacity; request reinforcement if strained.",
         "Follow up with reporting facilities \u2014 confidence in this score is reduced by data gaps."
       ],
-      "explanation": "Migori is at normal/routine risk for malaria (27.0%), driven mainly by recent rainfall totals, rainfall running above normal for the area, and average temperatures. This estimate reflects current environmental and health-system conditions, not a confirmed outbreak.",
-      "reported_cases": 19,
+      "explanation": "Migori is at normal/routine risk for malaria (21.5%), driven mainly by recent rainfall totals, rainfall running above normal for the area, and rainfall mm latest. This estimate reflects current environmental and health-system conditions, not a confirmed outbreak.",
+      "reported_cases": 12,
       "cases_source": "placeholder_synthetic"
     },
     "cholera": {
-      "run_date": "2026-11-30",
+      "run_date": "2026-12-03",
       "county": "Migori",
       "disease": "cholera",
-      "risk_score": 13.4,
+      "risk_score": 14.0,
       "alert_level": "normal",
-      "rainfall_mm": 29.8,
-      "temperature_c": 22.53333333333334,
+      "rainfall_mm": 28.7,
+      "temperature_c": 23.093333333333327,
       "ndvi": 0.5,
       "wash_score": 0.6,
       "mobility_score": 0.4,
@@ -250,20 +249,20 @@
         "Follow up with reporting facilities \u2014 confidence in this score is reduced by data gaps.",
         "Coordinate cross-border screening given elevated population movement."
       ],
-      "explanation": "Migori is at normal/routine risk for cholera (13.4%), driven mainly by recent rainfall totals, rainfall running above normal for the area, and completeness of recent reporting. This estimate reflects current environmental and health-system conditions, not a confirmed outbreak.",
+      "explanation": "Migori is at normal/routine risk for cholera (14.0%), driven mainly by recent rainfall totals, rainfall running above normal for the area, and completeness of recent reporting. This estimate reflects current environmental and health-system conditions, not a confirmed outbreak.",
       "reported_cases": 0,
       "cases_source": "placeholder_synthetic"
     }
   },
   "Kisii": {
     "malaria": {
-      "run_date": "2026-11-30",
+      "run_date": "2026-12-03",
       "county": "Kisii",
       "disease": "malaria",
-      "risk_score": 32.7,
+      "risk_score": 23.4,
       "alert_level": "normal",
-      "rainfall_mm": 47.2,
-      "temperature_c": 20.160000000000004,
+      "rainfall_mm": 31.1,
+      "temperature_c": 20.500000000000004,
       "ndvi": 0.5,
       "wash_score": 0.6,
       "mobility_score": 0.4,
@@ -283,18 +282,18 @@
         "Follow up with reporting facilities \u2014 confidence in this score is reduced by data gaps.",
         "Assess bed and staffing capacity; request reinforcement if strained."
       ],
-      "explanation": "Kisii is at normal/routine risk for malaria (32.7%), driven mainly by recent rainfall totals, rainfall running above normal for the area, and average temperatures. This estimate reflects current environmental and health-system conditions, not a confirmed outbreak.",
-      "reported_cases": 24,
+      "explanation": "Kisii is at normal/routine risk for malaria (23.4%), driven mainly by recent rainfall totals, rainfall running above normal for the area, and average temperatures. This estimate reflects current environmental and health-system conditions, not a confirmed outbreak.",
+      "reported_cases": 11,
       "cases_source": "placeholder_synthetic"
     },
     "cholera": {
-      "run_date": "2026-11-30",
+      "run_date": "2026-12-03",
       "county": "Kisii",
       "disease": "cholera",
-      "risk_score": 16.7,
+      "risk_score": 12.5,
       "alert_level": "normal",
-      "rainfall_mm": 47.2,
-      "temperature_c": 20.160000000000004,
+      "rainfall_mm": 31.1,
+      "temperature_c": 20.500000000000004,
       "ndvi": 0.5,
       "wash_score": 0.6,
       "mobility_score": 0.4,
@@ -305,30 +304,29 @@
         "rainfall_anomaly",
         "data_quality_score",
         "mobility_score",
-        "wash_score"
+        "beds_proxy"
       ],
       "recommended_actions": [
         "Continue routine monitoring; no additional action required.",
         "Inspect drainage and water sources for contamination risk after heavy rainfall.",
         "Investigate unusual rainfall pattern versus county baseline.",
         "Follow up with reporting facilities \u2014 confidence in this score is reduced by data gaps.",
-        "Coordinate cross-border screening given elevated population movement.",
-        "Coordinate with WASH partners on water/sanitation gaps."
+        "Coordinate cross-border screening given elevated population movement."
       ],
-      "explanation": "Kisii is at normal/routine risk for cholera (16.7%), driven mainly by recent rainfall totals, rainfall running above normal for the area, and completeness of recent reporting. This estimate reflects current environmental and health-system conditions, not a confirmed outbreak.",
+      "explanation": "Kisii is at normal/routine risk for cholera (12.5%), driven mainly by recent rainfall totals, rainfall running above normal for the area, and completeness of recent reporting. This estimate reflects current environmental and health-system conditions, not a confirmed outbreak.",
       "reported_cases": 6,
       "cases_source": "placeholder_synthetic"
     }
   },
   "Nyamira": {
     "malaria": {
-      "run_date": "2026-11-30",
+      "run_date": "2026-12-03",
       "county": "Nyamira",
       "disease": "malaria",
-      "risk_score": 24.1,
+      "risk_score": 21.9,
       "alert_level": "normal",
-      "rainfall_mm": 35.60000000000001,
-      "temperature_c": 18.45333333333333,
+      "rainfall_mm": 37.7,
+      "temperature_c": 18.766666666666662,
       "ndvi": 0.5,
       "wash_score": 0.6,
       "mobility_score": 0.4,
@@ -338,28 +336,28 @@
         "rainfall_mm_total_14d",
         "rainfall_anomaly",
         "temperature_c_mean",
-        "health_capacity_score",
-        "data_quality_score"
+        "data_quality_score",
+        "health_capacity_score"
       ],
       "recommended_actions": [
         "Continue routine monitoring; no additional action required.",
         "Inspect drainage and water sources for contamination risk after heavy rainfall.",
         "Investigate unusual rainfall pattern versus county baseline.",
-        "Assess bed and staffing capacity; request reinforcement if strained.",
-        "Follow up with reporting facilities \u2014 confidence in this score is reduced by data gaps."
+        "Follow up with reporting facilities \u2014 confidence in this score is reduced by data gaps.",
+        "Assess bed and staffing capacity; request reinforcement if strained."
       ],
-      "explanation": "Nyamira is at normal/routine risk for malaria (24.1%), driven mainly by recent rainfall totals, rainfall running above normal for the area, and average temperatures. This estimate reflects current environmental and health-system conditions, not a confirmed outbreak.",
-      "reported_cases": 25,
+      "explanation": "Nyamira is at normal/routine risk for malaria (21.9%), driven mainly by recent rainfall totals, rainfall running above normal for the area, and average temperatures. This estimate reflects current environmental and health-system conditions, not a confirmed outbreak.",
+      "reported_cases": 13,
       "cases_source": "placeholder_synthetic"
     },
     "cholera": {
-      "run_date": "2026-11-30",
+      "run_date": "2026-12-03",
       "county": "Nyamira",
       "disease": "cholera",
-      "risk_score": 10.7,
+      "risk_score": 12.3,
       "alert_level": "normal",
-      "rainfall_mm": 35.60000000000001,
-      "temperature_c": 18.45333333333333,
+      "rainfall_mm": 37.7,
+      "temperature_c": 18.766666666666662,
       "ndvi": 0.5,
       "wash_score": 0.6,
       "mobility_score": 0.4,
@@ -368,20 +366,20 @@
       "top_drivers": [
         "rainfall_mm_total_14d",
         "rainfall_anomaly",
-        "mobility_score",
         "data_quality_score",
+        "mobility_score",
         "wash_score"
       ],
       "recommended_actions": [
         "Continue routine monitoring; no additional action required.",
         "Inspect drainage and water sources for contamination risk after heavy rainfall.",
         "Investigate unusual rainfall pattern versus county baseline.",
-        "Coordinate cross-border screening given elevated population movement.",
         "Follow up with reporting facilities \u2014 confidence in this score is reduced by data gaps.",
+        "Coordinate cross-border screening given elevated population movement.",
         "Coordinate with WASH partners on water/sanitation gaps."
       ],
-      "explanation": "Nyamira is at normal/routine risk for cholera (10.7%), driven mainly by recent rainfall totals, rainfall running above normal for the area, and population movement levels. This estimate reflects current environmental and health-system conditions, not a confirmed outbreak.",
-      "reported_cases": 7,
+      "explanation": "Nyamira is at normal/routine risk for cholera (12.3%), driven mainly by recent rainfall totals, rainfall running above normal for the area, and completeness of recent reporting. This estimate reflects current environmental and health-system conditions, not a confirmed outbreak.",
+      "reported_cases": 0,
       "cases_source": "placeholder_synthetic"
     }
   }
